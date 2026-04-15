@@ -1,0 +1,8 @@
+{
+  "name": "ElevenChat",
+  "description": "A fully functional WhatsApp clone with local persistence, 11-digit phone validation, and Gemini AI integration for smart replies.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
